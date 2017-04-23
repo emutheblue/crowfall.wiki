@@ -22,6 +22,8 @@ Welcome to the crowfall wiki!
 
 ### Contributing
 
+[Patch Notes](https://community.crowfall.com/index.php?/forum/92-pre-alpha-40-news-and-announcements/)
+
 [DevTracker](http://crowfall.com/en/devtracker/)
 
 [Testing Schedule](https://crowfall.com/en/playtest-schedule/)

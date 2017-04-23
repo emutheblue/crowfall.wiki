@@ -32,7 +32,7 @@ Welcome to the crowfall wiki!
 
 [Reddit](https://www.reddit.com/r/crowfall/)
 
-[Unoffocial Discord](https://discordapp.com/invite/0wjluGLmPPK9K6Lw)
+[Unofficial Discord](https://discordapp.com/invite/0wjluGLmPPK9K6Lw)
 
 [Guild Recruitment Forum](https://community.crowfall.com/index.php?/forum/5-guild-recruiting/)
 
